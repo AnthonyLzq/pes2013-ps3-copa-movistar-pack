@@ -1,3 +1,5 @@
+> **Español:** [README.md](README.md) · **English:** [README.en.md](README.en.md)
+
 # PES 2013 PS3 — Copa Movistar 2013 (Liga Peruana) — Pack completo
 
 **Option File + Data Pack 5.00 PS3** para jugar la **Liga Máster con Alianza Lima** (o cualquier equipo peruano) con plantiles coherentes, kits, escudos y estadios peruanos.
