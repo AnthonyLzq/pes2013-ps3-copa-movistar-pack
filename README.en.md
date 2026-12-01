@@ -6,6 +6,8 @@
 
 Tested and working on **HEN 3.5.0 / HFW 4.93** (December 2026). Should work on any HEN 4.84–4.93 and CFW.
 
+**Download:** [Archive.org](https://archive.org/details/pes-2013-ps3-copa-movistar-2013-pack-blus31029) · [GitHub Releases v1.0.0](https://github.com/AnthonyLzq/pes2013-ps3-copa-movistar-pack/releases/download/v1.0.0/PES2013_PS3_CopaMovistar2013_LigaPeruana_BLUS31029.zip)
+
 ## What's included
 
 The full bundle (zip, ~328 MB) is in [Releases](../../releases) and includes:
